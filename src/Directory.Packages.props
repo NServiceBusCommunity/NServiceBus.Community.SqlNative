@@ -15,7 +15,7 @@
     <PackageVersion Include="NServiceBus.Community.Attachments.Sql.Raw" Version="19.9.0" />
     <PackageVersion Include="NServiceBus.Newtonsoft.Json" Version="5.0.2" />
     <PackageVersion Include="NServiceBus.Transport.SqlServer" Version="9.3.0" />
-    <PackageVersion Include="ProjectDefaults" Version="1.0.196" />
+    <PackageVersion Include="ProjectDefaults" Version="1.0.197" />
     <PackageVersion Include="Polyfill" Version="12.2.0" />
     <PackageVersion Include="Sbom" Version="1.0.0" />
     <PackageVersion Include="Verify.SqlServer" Version="12.6.0" />
@@ -27,6 +27,6 @@
     <PackageVersion Include="System.Text.Json" Version="11.0.1" />
     <PackageVersion Include="SimpleInfoName" Version="3.2.2" />
     <PackageVersion Include="Verify" Version="33.9.4" />
-    <PackageVersion Include="TUnit" Version="1.95.10" />
+    <PackageVersion Include="TUnit" Version="1.96.0" />
   </ItemGroup>
 </Project>
